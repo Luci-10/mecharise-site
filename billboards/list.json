@@ -1,0 +1,11 @@
+{
+ "signs": [
+  {
+   "name": "season-1",
+   "picture": "18a5687cfa9fcada.jpg",
+   "from": "2027-01-01",
+   "until": "2027-05-31",
+   "ours": true
+  }
+ ]
+}
